@@ -1,24 +1,35 @@
 {
-  "fetchedAt": "2026-12-02T08:42:35.604Z",
+  "fetchedAt": "2026-12-05T22:59:50.216Z",
   "season": 20262027,
   "regularSeason": {
-    "gamesPlayed": 19,
-    "goals": 7,
-    "assists": 6,
-    "points": 13,
+    "gamesPlayed": 20,
+    "goals": 8,
+    "assists": 7,
+    "points": 15,
     "plusMinus": 7,
-    "shots": 38,
+    "shots": 41,
     "pim": 4,
-    "powerPlayPoints": 1,
+    "powerPlayPoints": 2,
     "gameWinningGoals": 0
   },
   "career": {
-    "gamesPlayed": 21,
-    "goals": 7,
-    "assists": 7,
-    "points": 14
+    "gamesPlayed": 22,
+    "goals": 8,
+    "assists": 8,
+    "points": 16
   },
   "last5Games": [
+    {
+      "gameDate": "2026-12-05",
+      "opponentAbbrev": "DET",
+      "homeRoadFlag": "H",
+      "goals": 1,
+      "assists": 1,
+      "points": 2,
+      "plusMinus": 0,
+      "shots": 3,
+      "toi": "12:36"
+    },
     {
       "gameDate": "2026-12-01",
       "opponentAbbrev": "COL",
@@ -62,17 +73,6 @@
       "plusMinus": 1,
       "shots": 3,
       "toi": "17:27"
-    },
-    {
-      "gameDate": "2026-10-31",
-      "opponentAbbrev": "CHI",
-      "homeRoadFlag": "H",
-      "goals": 0,
-      "assists": 1,
-      "points": 1,
-      "plusMinus": 0,
-      "shots": 0,
-      "toi": "13:02"
     }
   ]
 }
