@@ -153,6 +153,11 @@
           "@type": "Question",
           "name": "Where can I buy a James Hagens jersey?",
           "acceptedAnswer": { "@type": "Answer", "text": "Official Boston Bruins James Hagens #44 jerseys are sold at the NHL Shop (shop.nhl.com)." }
+        },
+        {
+          "@type": "Question",
+          "name": "Where can I buy signed James Hagens memorabilia?",
+          "acceptedAnswer": { "@type": "Answer", "text": "James Hagens has an exclusive autograph and memorabilia deal with Upper Deck. Signed jerseys, pucks and photos, all authenticated by Upper Deck Authenticated, are sold at the Upper Deck Store (upperdeckstore.com)." }
         }
       ]
     }
@@ -316,6 +321,25 @@ footer a{color:var(--white)}
 .jb-photo img{display:block;width:100%;height:auto;aspect-ratio:3/4;object-fit:cover}
 .contact .pframe{width:min(260px,100%)}
 @media (max-width:860px){.split,.split.left{grid-template-columns:1fr}.split .pframe{position:static;max-width:420px}.honors-split .honors{grid-template-columns:1fr}.jerseyband .wrap{flex-wrap:wrap}.jb-photo{flex-basis:160px;margin:0}}
+
+/* memorabilia (Upper Deck Authenticated) */
+.mem-cta{background:var(--gold);color:var(--board)}
+.memC .card{display:grid;grid-template-columns:minmax(0,340px) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center;background:var(--white);border:1px solid var(--line);padding:clamp(18px,3vw,36px);position:relative;
+  background-image:repeating-linear-gradient(45deg,rgba(11,61,145,.035) 0 2px,transparent 2px 10px)}
+.memC .card::before{content:"";position:absolute;inset:8px;border:2px solid var(--gold);pointer-events:none}
+.memC .ph{position:relative}
+.memC .holo{position:absolute;right:-26px;bottom:-26px;width:124px;aspect-ratio:1;border-radius:50%;display:grid;place-items:center;
+  background:conic-gradient(from 30deg,#e8f1ff,#fff2c6,#ffd9e1,#d9fff3,#e8f1ff);box-shadow:0 8px 22px rgba(15,26,36,.28);border:3px solid var(--white)}
+.memC .holo img{width:78%;height:auto}
+.memC .stamp{display:inline-block;font:600 12px/1 var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--blue);border:1px solid var(--blue);padding:6px 9px;margin-bottom:14px}
+.memC h2{margin:4px 0 16px}
+.memC p{color:var(--soft);max-width:56ch;margin:0 0 18px}
+.memC dl{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 20px;margin:0 0 26px;border-top:1px solid var(--line)}
+.memC dl div{padding:12px 0;border-bottom:1px solid var(--line)}
+.memC dt{font:800 20px/1.1 var(--display);text-transform:uppercase}
+.memC dd{margin:2px 0 0;font:400 12px/1.4 var(--mono);color:var(--dim)}
+.memC .mem-cta{background:var(--board);color:var(--gold)}
+@media (max-width:860px){.memC .card{grid-template-columns:1fr}.memC .ph{max-width:360px}.memC .holo{right:-10px;width:100px}}
 </style>
 </head>
 <body>
@@ -330,6 +354,7 @@ footer a{color:var(--white)}
         <li><a href="#bio">Bio</a></li>
         <li><a href="#career">Career</a></li>
         <li><a href="#honors">Honors</a></li>
+        <li><a href="#memorabilia">Signed</a></li>
         <li><a href="#contact">Contact</a></li>
         <li class="keep"><a class="shop" href="/jersey/" rel="nofollow">Shop Jersey</a></li>
       </ul>
@@ -428,6 +453,25 @@ footer a{color:var(--white)}
     </div>
   </section>
 
+  <section id="memorabilia" class="memC" aria-labelledby="mem-h">
+    <div class="wrap">
+      <div class="eyebrow">Memorabilia</div>
+      <div class="card">
+        <div class="ph">
+          <figure class="pframe"><img src="/img/hagens-1b.jpg" alt="James Hagens lines up for a faceoff for the Bruins" width="900" height="1200" loading="lazy" style="object-position:center 30%"><figcaption>Official Upper Deck signee</figcaption></figure>
+          <div class="holo"><img src="/img/uda/uda-logo-black.svg" alt="Upper Deck Authenticated Memorabilia" width="98" height="85"></div>
+        </div>
+        <div>
+          <span class="stamp">Certificate of authenticity</span>
+          <h2 id="mem-h">The official signed collection</h2>
+          <p>James Hagens has an exclusive autograph and memorabilia deal with Upper Deck. Browse every signed jersey, puck and photo in one place, each one authenticated by Upper Deck.</p>
+          <dl><div><dt>Signed jerseys</dt><dd>Boston College maroon &amp; white replicas</dd></div><div><dt>Signed pucks</dt><dd>USA Hockey &amp; Boston College, some inscribed</dd></div><div><dt>Signed photos</dt><dd>16x20 and 20x24 action prints</dd></div><div><dt>Dual-signed</dt><dd>Prints with Cole Eiserman</dd></div></dl>
+          <a class="btn mem-cta" href="/memorabilia/" rel="nofollow">Shop the collection at Upper Deck</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <section class="jerseyband" aria-labelledby="jersey-h">
     <div class="wrap">
       <div>
@@ -450,6 +494,7 @@ footer a{color:var(--white)}
       <details><summary>How old is James Hagens and where is he from?</summary><p>James Hagens was born on November 3, 2006, in Hauppauge, New York, on Long Island.</p></details>
       <details><summary>How many points does James Hagens have this season?</summary><p>{{STATS_SENTENCE}}</p></details>
       <details><summary>Where can I buy a James Hagens jersey?</summary><p>Official Boston Bruins James Hagens #44 jerseys are sold at the <a href="/jersey/" rel="nofollow">NHL Shop</a>.</p></details>
+      <details><summary>Where can I buy signed James Hagens memorabilia?</summary><p>James Hagens has an exclusive autograph and memorabilia deal with Upper Deck. Signed jerseys, pucks and photos, all authenticated by Upper Deck Authenticated, are sold at the <a href="/memorabilia/" rel="nofollow">Upper Deck Store</a>.</p></details>
     </div>
   </section>
 
@@ -487,6 +532,10 @@ footer a{color:var(--white)}
   // Count jersey button clicks in Google Analytics
   document.querySelectorAll('a[href="/jersey/"]').forEach(function (a) {
     a.addEventListener('click', function () { gtag('event', 'jersey_click', { link_text: a.textContent.trim() }); });
+  });
+  // Count Upper Deck memorabilia clicks
+  document.querySelectorAll('a[href="/memorabilia/"]').forEach(function (a) {
+    a.addEventListener('click', function () { gtag('event', 'memorabilia_click', { link_text: a.textContent.trim() }); });
   });
 </script>
 </body>

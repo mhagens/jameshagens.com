@@ -55,6 +55,8 @@ server {
 
 Edit `jerseyUrl` in `config.json`. Every "Shop" button goes through `/jersey/`, which redirects there.
 
+The Upper Deck memorabilia buttons work the same way: edit `memorabiliaUrl`, and `/memorabilia/` redirects there. Clicks are counted in Google Analytics as `memorabilia_click`.
+
 ## After launch (SEO checklist)
 
 1. Add the site to [Google Search Console](https://search.google.com/search-console) and submit `https://jameshagens.com/sitemap.xml`. Do the same in Bing Webmaster Tools.

@@ -1,7 +1,7 @@
 // Builds site/index.html from src/index.template.html with the latest NHL stats.
 // Usage: node scripts/build.mjs           (fetch fresh stats, fall back to data/stats.json)
 //        node scripts/build.mjs --offline (use data/stats.json only)
-import { readFile, writeFile, access } from "node:fs/promises";
+import { readFile, writeFile, access, mkdir } from "node:fs/promises";
 import { fileURLToPath } from "node:url";
 import path from "node:path";
 
@@ -112,6 +112,20 @@ await writeFile(p("site", "jersey", "index.html"), `<!doctype html>
 <link rel="canonical" href="${config.siteUrl}/">
 </head><body style="font-family:system-ui;background:#eef3f6;color:#0f1a24;padding:24px">
 <p>Taking you to the NHL Shop… <a href="${jersey}" style="color:#c8102e">Continue to the James Hagens jersey</a></p>
+</body></html>
+`);
+
+// Same idea for the Upper Deck memorabilia link at /memorabilia/.
+const mem = esc(config.memorabiliaUrl);
+await mkdir(p("site", "memorabilia"), { recursive: true });
+await writeFile(p("site", "memorabilia", "index.html"), `<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Signed James Hagens Memorabilia | Upper Deck</title>
+<meta name="robots" content="noindex, follow">
+<meta http-equiv="refresh" content="0; url=${mem}">
+<link rel="canonical" href="${config.siteUrl}/">
+</head><body style="font-family:system-ui;background:#eef3f6;color:#0f1a24;padding:24px">
+<p>Taking you to the Upper Deck Store… <a href="${mem}" style="color:#c8102e">Continue to signed James Hagens memorabilia</a></p>
 </body></html>
 `);
 
