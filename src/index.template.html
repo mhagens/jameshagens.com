@@ -282,7 +282,8 @@ th:first-child,td:first-child,th:nth-child(2),td:nth-child(2){text-align:left}
 .faq a{color:var(--blue)}
 
 /* contact + footer */
-.contact .wrap{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap}
+.contact .wrap{display:grid;grid-template-columns:minmax(0,1fr) 260px;align-items:center;gap:clamp(24px,4vw,56px)}
+.contact .ctas{margin-top:24px}
 .contact p{color:var(--soft);margin:0;max-width:56ch}
 footer{background:var(--board);color:var(--board-dim);padding-block:32px 48px;font-size:13px}
 footer .wrap{display:grid;gap:16px}
@@ -320,6 +321,7 @@ footer a{color:var(--white)}
 .jb-photo{flex:0 0 220px;margin:-20px 0 -20px auto;align-self:center;border:8px solid var(--white);box-shadow:0 12px 30px rgba(0,0,0,.25)}
 .jb-photo img{display:block;width:100%;height:auto;aspect-ratio:3/4;object-fit:cover}
 .contact .pframe{width:min(260px,100%)}
+@media (max-width:860px){.contact .wrap{grid-template-columns:1fr}}
 @media (max-width:860px){.split,.split.left{grid-template-columns:1fr}.split .pframe{position:static;max-width:420px}.honors-split .honors{grid-template-columns:1fr}.jerseyband .wrap{flex-wrap:wrap}.jb-photo{flex-basis:160px;margin:0}}
 
 /* memorabilia (Upper Deck Authenticated) */
@@ -504,12 +506,12 @@ footer a{color:var(--white)}
         <div class="eyebrow">Contact</div>
         <h2>Media &amp; partnerships</h2>
         <p>Follow James on Instagram. For media requests, appearances, autographs and partnerships, contact his agency, The OT Sports Group.</p>
+        <div class="ctas" style="display:flex;gap:12px;flex-wrap:wrap">
+          <a class="btn ghost" href="https://www.instagram.com/jameshagens_4/" rel="noopener me">Instagram @jameshagens_4</a>
+          <a class="btn primary" href="{{CONTACT_URL}}" rel="noopener">Contact The OT Sports Group</a>
+        </div>
       </div>
       <figure class="pframe"><img src="/img/hagens-5.jpg" alt="James Hagens relaxes with a Bruins teammate at the rink" width="900" height="1200" loading="lazy" style="object-position:center 40%"><figcaption>Off the ice</figcaption></figure>
-      <div class="ctas" style="display:flex;gap:12px;flex-wrap:wrap">
-        <a class="btn ghost" href="https://www.instagram.com/jameshagens_4/" rel="noopener me">Instagram @jameshagens_4</a>
-        <a class="btn primary" href="{{CONTACT_URL}}" rel="noopener">Contact The OT Sports Group</a>
-      </div>
     </div>
   </section>
 </main>
