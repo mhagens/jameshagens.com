@@ -1,24 +1,35 @@
 {
-  "fetchedAt": "2026-12-11T11:50:52.410Z",
+  "fetchedAt": "2026-12-12T23:56:29.124Z",
   "season": 20262027,
   "regularSeason": {
-    "gamesPlayed": 22,
+    "gamesPlayed": 23,
     "goals": 8,
-    "assists": 8,
-    "points": 16,
-    "plusMinus": 9,
-    "shots": 45,
+    "assists": 9,
+    "points": 17,
+    "plusMinus": 10,
+    "shots": 47,
     "pim": 4,
     "powerPlayPoints": 2,
     "gameWinningGoals": 0
   },
   "career": {
-    "gamesPlayed": 24,
+    "gamesPlayed": 25,
     "goals": 8,
-    "assists": 9,
-    "points": 17
+    "assists": 10,
+    "points": 18
   },
   "last5Games": [
+    {
+      "gameDate": "2026-12-12",
+      "opponentAbbrev": "NJD",
+      "homeRoadFlag": "H",
+      "goals": 0,
+      "assists": 1,
+      "points": 1,
+      "plusMinus": 1,
+      "shots": 2,
+      "toi": "14:38"
+    },
     {
       "gameDate": "2026-12-10",
       "opponentAbbrev": "TBL",
@@ -62,17 +73,6 @@
       "plusMinus": -1,
       "shots": 1,
       "toi": "12:30"
-    },
-    {
-      "gameDate": "2026-11-29",
-      "opponentAbbrev": "VAN",
-      "homeRoadFlag": "H",
-      "goals": 1,
-      "assists": 0,
-      "points": 1,
-      "plusMinus": 1,
-      "shots": 3,
-      "toi": "12:00"
     }
   ]
 }
