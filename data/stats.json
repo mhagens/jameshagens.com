@@ -1,24 +1,35 @@
 {
-  "fetchedAt": "2026-12-12T23:56:29.124Z",
+  "fetchedAt": "2026-12-14T04:19:14.066Z",
   "season": 20262027,
   "regularSeason": {
-    "gamesPlayed": 23,
+    "gamesPlayed": 24,
     "goals": 8,
     "assists": 9,
     "points": 17,
-    "plusMinus": 10,
-    "shots": 47,
+    "plusMinus": 9,
+    "shots": 48,
     "pim": 4,
     "powerPlayPoints": 2,
     "gameWinningGoals": 0
   },
   "career": {
-    "gamesPlayed": 25,
+    "gamesPlayed": 26,
     "goals": 8,
     "assists": 10,
     "points": 18
   },
   "last5Games": [
+    {
+      "gameDate": "2026-12-13",
+      "opponentAbbrev": "CAR",
+      "homeRoadFlag": "R",
+      "goals": 0,
+      "assists": 0,
+      "points": 0,
+      "plusMinus": -1,
+      "shots": 1,
+      "toi": "13:55"
+    },
     {
       "gameDate": "2026-12-12",
       "opponentAbbrev": "NJD",
@@ -62,17 +73,6 @@
       "plusMinus": 0,
       "shots": 3,
       "toi": "12:36"
-    },
-    {
-      "gameDate": "2026-12-01",
-      "opponentAbbrev": "COL",
-      "homeRoadFlag": "H",
-      "goals": 0,
-      "assists": 0,
-      "points": 0,
-      "plusMinus": -1,
-      "shots": 1,
-      "toi": "12:30"
     }
   ]
 }
