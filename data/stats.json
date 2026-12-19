@@ -1,8 +1,8 @@
 {
-  "fetchedAt": "2026-12-18T04:57:28.903Z",
+  "fetchedAt": "2026-12-19T20:10:04.923Z",
   "season": 20262027,
   "regularSeason": {
-    "gamesPlayed": 26,
+    "gamesPlayed": 27,
     "goals": 8,
     "assists": 10,
     "points": 18,
@@ -19,6 +19,17 @@
     "points": 19
   },
   "last5Games": [
+    {
+      "gameDate": "2026-12-19",
+      "opponentAbbrev": "NJD",
+      "homeRoadFlag": "R",
+      "goals": 0,
+      "assists": 0,
+      "points": 0,
+      "plusMinus": 0,
+      "shots": 0,
+      "toi": "11:47"
+    },
     {
       "gameDate": "2026-12-17",
       "opponentAbbrev": "STL",
@@ -62,17 +73,6 @@
       "plusMinus": 1,
       "shots": 2,
       "toi": "14:38"
-    },
-    {
-      "gameDate": "2026-12-10",
-      "opponentAbbrev": "TBL",
-      "homeRoadFlag": "R",
-      "goals": 0,
-      "assists": 0,
-      "points": 0,
-      "plusMinus": 1,
-      "shots": 1,
-      "toi": "12:17"
     }
   ]
 }
