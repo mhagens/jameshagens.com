@@ -1,8 +1,8 @@
 {
-  "fetchedAt": "2026-12-20T23:18:36.381Z",
+  "fetchedAt": "2026-12-23T05:44:30.863Z",
   "season": 20262027,
   "regularSeason": {
-    "gamesPlayed": 28,
+    "gamesPlayed": 29,
     "goals": 8,
     "assists": 10,
     "points": 18,
@@ -13,12 +13,23 @@
     "gameWinningGoals": 0
   },
   "career": {
-    "gamesPlayed": 30,
+    "gamesPlayed": 31,
     "goals": 8,
     "assists": 11,
     "points": 19
   },
   "last5Games": [
+    {
+      "gameDate": "2026-12-22",
+      "opponentAbbrev": "NYI",
+      "homeRoadFlag": "R",
+      "goals": 0,
+      "assists": 0,
+      "points": 0,
+      "plusMinus": 0,
+      "shots": 0,
+      "toi": "9:51"
+    },
     {
       "gameDate": "2026-12-20",
       "opponentAbbrev": "PHI",
@@ -62,17 +73,6 @@
       "plusMinus": 0,
       "shots": 1,
       "toi": "14:28"
-    },
-    {
-      "gameDate": "2026-12-13",
-      "opponentAbbrev": "CAR",
-      "homeRoadFlag": "R",
-      "goals": 0,
-      "assists": 0,
-      "points": 0,
-      "plusMinus": -1,
-      "shots": 1,
-      "toi": "13:55"
     }
   ]
 }
